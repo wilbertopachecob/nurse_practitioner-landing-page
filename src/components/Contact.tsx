@@ -17,7 +17,7 @@ const Contact: React.FC = () => {
           <h3>{t('contact.detailsTitle')}</h3>
           <ul className="contact-list">
             <li>
-              <a href={CONTACT.phone.tel} aria-label={`${t('aria.call')} ${CONTACT.phone.display}`}>
+              <a href={CONTACT.phone.tel}>
                 <span className="ico" aria-hidden="true"><FaPhone /></span>
                 <span>
                   <small>{t('contact.phone')}</small>
@@ -45,12 +45,14 @@ const Contact: React.FC = () => {
                     href={CONTACT.drue.mapsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`${t('contact.drueName')} - ${t('aria.viewOnGoogleMaps')}`}
                   >
                     <span className="ico" aria-hidden="true"><FaMapMarkerAlt /></span>
                     <span>
                       <small>{t('contact.location')}</small>
                       <b>{CONTACT.drue.address}</b>
+                    </span>
+                    <span className="sr-only">
+                      {' '}({t('aria.viewOnGoogleMaps')}, {t('aria.newTab')})
                     </span>
                   </a>
                 </li>
@@ -59,13 +61,13 @@ const Contact: React.FC = () => {
                     href={CONTACT.drue.website.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`${t('aria.visit')} ${CONTACT.drue.website.display}`}
                   >
                     <span className="ico" aria-hidden="true"><FaGlobe /></span>
                     <span>
                       <small>{t('contact.website')}</small>
                       <b>{CONTACT.drue.website.display}</b>
                     </span>
+                    <span className="sr-only"> ({t('aria.newTab')})</span>
                   </a>
                 </li>
               </ul>

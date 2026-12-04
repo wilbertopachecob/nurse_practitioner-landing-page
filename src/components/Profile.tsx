@@ -29,10 +29,12 @@ const Profile: React.FC = () => {
               target="_blank"
               rel="noopener noreferrer"
               className="profile-location"
-              aria-label={`${t('about.location')} - ${t('aria.viewOnGoogleMaps')}`}
             >
               <FaMapMarkerAlt aria-hidden="true" />
               <span>{t('about.location')}</span>
+              <span className="sr-only">
+                {' '}({t('aria.viewOnGoogleMaps')}, {t('aria.newTab')})
+              </span>
             </a>
             <span><FaLanguage aria-hidden="true" />{t('hero.bilingual')}</span>
             <span><FaVideo aria-hidden="true" />{t('hero.tele')}</span>

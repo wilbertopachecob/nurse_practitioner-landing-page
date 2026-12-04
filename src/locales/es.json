@@ -114,7 +114,7 @@
   },
   "crisis": {
     "title": "¿En crisis? Hay ayuda disponible ahora mismo.",
-    "body": "Si tú o alguien que conoces está en peligro inmediato, llama al <b>911</b>. Para apoyo gratuito y confidencial 24/7, llama o envía un mensaje al <b>988</b> (Línea de Crisis y Suicidio). Este sitio no es para emergencias médicas."
+    "body": "Si tú o alguien que conoces está en peligro inmediato, llama al <emergency>911</emergency>. Para apoyo gratuito y confidencial 24/7, llama o envía un mensaje al <lifeline>988</lifeline> (Línea de Crisis y Suicidio). Este sitio no es para emergencias médicas."
   },
   "book": {
     "eyebrow": "Tu primera visita",
@@ -160,11 +160,23 @@
     "mapShowingLocation": "Mapa mostrando la ubicación de",
     "mapLoading": "Cargando mapa",
     "callToAction": "Llamada a la acción",
+    "skipToContent": "Saltar al contenido principal",
+    "newTab": "se abre en una pestaña nueva",
+    "returnToTop": "Volver al inicio",
+    "emergency": "servicios de emergencia",
+    "lifeline": "Línea de Crisis y Suicidio",
+    "emailAction": "Enviar un correo a",
     "switchTo": "Cambiar a",
     "theme": "tema",
     "light": "claro",
     "dark": "oscuro",
     "english": "Inglés",
     "spanish": "Español"
+  },
+  "social": {
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "label": "Redes sociales"
   }
 }

@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { SECTIONS } from '@/constants';
+import { scrollToSection } from '@/utils/scroll';
 import '@/components/BrandLogo.css';
 
 interface BrandLogoProps {
@@ -13,7 +14,10 @@ const BrandLogo: React.FC<BrandLogoProps> = ({ variant = 'header' }) => {
     <a
       href={`#${SECTIONS.home}`}
       className={`brand-logo brand-logo--${variant}`}
-      aria-label={t('brand.home')}
+      onClick={(event) => {
+        event.preventDefault();
+        scrollToSection(SECTIONS.home);
+      }}
     >
       <span className="brand-mark" aria-hidden="true">
         MP
@@ -22,6 +26,7 @@ const BrandLogo: React.FC<BrandLogoProps> = ({ variant = 'header' }) => {
         <span className="brand-name">Mical Pacheco</span>
         <span className="brand-credentials">{t('brand.credentials')}</span>
       </span>
+      <span className="sr-only">, {t('aria.returnToTop')}</span>
     </a>
   );
 };

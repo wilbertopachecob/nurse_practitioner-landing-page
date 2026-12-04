@@ -22,4 +22,9 @@ export const scrollToSection: ScrollToSectionFunction = (targetId, offset = DESI
     top: offsetPosition,
     behavior: 'smooth',
   });
+
+  if (!element.hasAttribute('tabindex')) {
+    element.tabIndex = -1;
+  }
+  element.focus({ preventScroll: true });
 };
