@@ -24,15 +24,6 @@ export const CONTACT = {
     address: 'mical.pacheco.pmhnp@gmail.com',
     mailto: 'mailto:mical.pacheco.pmhnp@gmail.com',
   },
-  website: {
-    url: 'https://www.mindrejuvenation.net/',
-    display: 'www.mindrejuvenation.net',
-  },
-  practice: {
-    name: 'Mind Rejuvenation',
-    address: '4922 E 73rd St, Tulsa, OK 74136',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=4922+E+73rd+St+Tulsa+OK+74136',
-  },
   drue: {
     name: 'Drue Day Counseling & Consulting',
     phone: {
@@ -58,8 +49,8 @@ export const SOCIAL_MEDIA = {
 
 // Maps & URLs
 export const MAPS = {
-  embedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51607.65952950128!2d-95.99746227264406!3d36.057425945893876!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87b6924227674b4b%3A0x4dfb54d1248fb6f5!2sMind%20Rejuvenation!5e0!3m2!1sen!2sus!4v1771086885120!5m2!1sen!2sus',
-  linkUrl: CONTACT.practice.mapsUrl,
+  embedUrl: 'https://www.google.com/maps?q=1560+E+21st+St+Ste+320+Tulsa+OK+74114&output=embed',
+  linkUrl: CONTACT.drue.mapsUrl,
 } as const;
 
 // Base URL for SEO
@@ -100,8 +91,8 @@ export const IMAGES = {
 // SEO Meta Descriptions
 export const SEO = {
   descriptions: {
-    en: "Tulsa's #1 bilingual (English/Spanish) psychiatric nurse practitioner. Board-certified PMHNP at Mind Rejuvenation and Drue Day. Accepting new patients.",
-    es: 'La enfermera practicante psiquiátrica bilingüe (inglés/español) #1 en Tulsa. PMHNP certificada en Mind Rejuvenation y Drue Day. Nuevos pacientes bienvenidos.',
+    en: "Tulsa's #1 bilingual (English/Spanish) psychiatric nurse practitioner. Board-certified PMHNP at Drue Day Counseling & Consulting. Accepting new patients.",
+    es: 'La enfermera practicante psiquiátrica bilingüe (inglés/español) #1 en Tulsa. PMHNP certificada en Drue Day Counseling & Consulting. Nuevos pacientes bienvenidos.',
   },
   titles: {
     en: "Mical Pacheco, PMHNP-BC | #1 Bilingual Psychiatric NP in Tulsa",

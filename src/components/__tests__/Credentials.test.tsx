@@ -38,7 +38,7 @@ describe('Credentials', () => {
     );
 
     const credentialItems = document.querySelectorAll('.credential-item');
-    expect(credentialItems.length).toBe(7);
+    expect(credentialItems.length).toBe(6);
   });
 
   it('displays certification credential', () => {
@@ -85,7 +85,7 @@ describe('Credentials', () => {
 
     // Check that IconWrapper components are rendered
     const iconWrappers = container.querySelectorAll('.icon-wrapper');
-    expect(iconWrappers.length).toBe(7);
+    expect(iconWrappers.length).toBe(6);
 
     // Verify they have the medium size class
     iconWrappers.forEach((wrapper) => {
