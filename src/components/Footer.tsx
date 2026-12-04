@@ -28,7 +28,7 @@ const Footer = memo(() => {
             <ul>
               <li><a href={CONTACT.phone.tel}>{CONTACT.phone.display}</a></li>
               <li><a href={CONTACT.email.mailto}>{CONTACT.email.address}</a></li>
-              <li><a href={CONTACT.website.url}>{CONTACT.website.display}</a></li>
+              <li><a href={CONTACT.drue.website.url}>{CONTACT.drue.website.display}</a></li>
             </ul>
           </div>
         </div>

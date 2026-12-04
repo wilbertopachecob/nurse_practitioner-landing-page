@@ -11,7 +11,7 @@
     "promise": "La enfermera practicante psiquiátrica bilingüe #1 en Tulsa.",
     "h1a": "La #1 bilingüe en Tulsa,",
     "h1b": "enfermera practicante psiquiátrica.",
-    "sub": "Soy Mical Pacheco, PMHNP certificada. Evaluación y manejo de medicamentos en inglés y español, en Mind Rejuvenation y Drue Day Counseling & Consulting.",
+    "sub": "Soy Mical Pacheco, PMHNP certificada. Evaluación y manejo de medicamentos en inglés y español, en Drue Day Counseling & Consulting.",
     "note": "Llamada introductoria gratuita de 15 minutos · La mayoría de las dudas resueltas antes de tu primera visita.",
     "bilingual": "Inglés y Español",
     "tele": "Telemedicina segura"
@@ -40,7 +40,7 @@
     "title": "La atención debe sentirse como ser realmente escuchado.",
     "paragraph1": "Bienvenido. Me alegra mucho que estés aquí.",
     "paragraph2": "Buscar atención de salud mental puede sentirse abrumador, y solo estar aquí es un primer paso importante. Mi práctica se basa en la compasión, el respeto y la conexión genuina. Creo que la atención debe sentirse segura, de apoyo y adaptada a ti como persona íntegra.",
-    "paragraph3": "Como Enfermera Practicante de Salud Mental Psiquiátrica certificada, me tomo el tiempo para escuchar y entender tu historia, tus preocupaciones y tus metas. Atiendo pacientes en Mind Rejuvenation y en Drue Day Counseling & Consulting en Tulsa. Ya sea que te sientas ansioso, abrumado, estancado, o simplemente busques claridad y apoyo, no tienes que navegarlo solo.",
+    "paragraph3": "Como Enfermera Practicante de Salud Mental Psiquiátrica certificada, me tomo el tiempo para escuchar y entender tu historia, tus preocupaciones y tus metas. Atiendo pacientes en Drue Day Counseling & Consulting en Tulsa. Ya sea que te sientas ansioso, abrumado, estancado, o simplemente busques claridad y apoyo, no tienes que navegarlo solo.",
     "paragraph4": "Sería un honor apoyarte en tu camino hacia la sanación y el equilibrio.",
     "education": {
       "title": "Educación",
@@ -93,8 +93,6 @@
     "rnSub": "Práctica multiestatal",
     "certs": "BLS · ACLS · RCP",
     "certsSub": "Certificaciones vigentes",
-    "position": "Mind Rejuvenation",
-    "positionSub": "Posición actual · 2026-presente",
     "positionDrue": "Drue Day Counseling",
     "positionDrueSub": "Posición actual · 2026-presente",
     "languages": "Inglés y Español",
@@ -109,8 +107,7 @@
     "email": "Correo",
     "website": "Sitio web",
     "location": "Ubicación",
-    "practices": "Consultorios",
-    "mindName": "Mind Rejuvenation",
+    "practices": "Consultorio",
     "drueName": "Drue Day Counseling",
     "businessCard": "Tarjeta de Presentación",
     "businessCardDesc": "Escanee para guardar información de contacto"
@@ -128,7 +125,7 @@
     "note": "Respuesta típica dentro de un día hábil."
   },
   "footer": {
-    "blurb": "La enfermera practicante psiquiátrica bilingüe (inglés/español) #1 en Tulsa. Atención en Mind Rejuvenation y Drue Day, con telemedicina en todo Oklahoma.",
+    "blurb": "La enfermera practicante psiquiátrica bilingüe (inglés/español) #1 en Tulsa. Atención en Drue Day Counseling & Consulting, con telemedicina en todo Oklahoma.",
     "explore": "Explorar",
     "contact": "Contacto",
     "copyright": "© 2026 Mical Pacheco, PMHNP-BC. Todos los derechos reservados."
