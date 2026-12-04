@@ -114,7 +114,7 @@
   },
   "crisis": {
     "title": "In a crisis? Help is available right now.",
-    "body": "If you or someone you know is in immediate danger, call <b>911</b>. For free, confidential 24/7 support, call or text <b>988</b> (Suicide & Crisis Lifeline). This website is not for medical emergencies."
+    "body": "If you or someone you know is in immediate danger, call <emergency>911</emergency>. For free, confidential 24/7 support, call or text <lifeline>988</lifeline> (Suicide & Crisis Lifeline). This website is not for medical emergencies."
   },
   "book": {
     "eyebrow": "Your first visit",
@@ -160,11 +160,23 @@
     "mapShowingLocation": "Map showing location of",
     "mapLoading": "Map loading",
     "callToAction": "Call to action",
+    "skipToContent": "Skip to main content",
+    "newTab": "opens in a new tab",
+    "returnToTop": "Return to top",
+    "emergency": "emergency services",
+    "lifeline": "Suicide and Crisis Lifeline",
+    "emailAction": "Send an email to",
     "switchTo": "Switch to",
     "theme": "theme",
     "light": "light",
     "dark": "dark",
     "english": "English",
     "spanish": "Spanish"
+  },
+  "social": {
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "LinkedIn",
+    "label": "Social media"
   }
 }

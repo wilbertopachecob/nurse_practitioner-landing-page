@@ -33,8 +33,11 @@ const AppContent: React.FC = () => {
     <>
       <SEO />
       <div className="app">
+        <a className="skip-link" href="#main-content">
+          {t('aria.skipToContent')}
+        </a>
         <Header />
-        <main>
+        <main id="main-content" tabIndex={-1}>
           <Profile />
           <TrustStrip />
           <About />

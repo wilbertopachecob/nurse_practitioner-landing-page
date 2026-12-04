@@ -13,8 +13,8 @@ describe('CrisisNotice', () => {
     );
 
     expect(screen.getByText(/in a crisis\? help is available right now/i)).toBeInTheDocument();
-    expect(screen.getByText('911')).toBeInTheDocument();
-    expect(screen.getByText('988')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /911/ })).toHaveAttribute('href', 'tel:911');
+    expect(screen.getByRole('link', { name: /988/ })).toHaveAttribute('href', 'tel:988');
   });
 
   it('renders as note landmark', () => {

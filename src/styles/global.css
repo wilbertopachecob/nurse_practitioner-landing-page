@@ -89,14 +89,14 @@ p {
 
 a {
   color: var(--text-accent);
-  text-decoration: none;
-  transition: color 0.2s ease, opacity 0.2s ease;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  transition: color 0.2s ease;
   font-weight: 500;
 }
 
 a:hover {
   color: var(--text-accent-hover);
-  opacity: 0.9;
 }
 
 a:focus-visible {
