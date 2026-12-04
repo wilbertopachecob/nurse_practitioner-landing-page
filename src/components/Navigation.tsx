@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect, KeyboardEvent, FocusEvent, MouseEvent } from 'react';
 import { useTranslation } from 'react-i18next';
-import { FaBars, FaTimes } from 'react-icons/fa';
-import { SECTIONS } from '@/constants';
+import { FaBars, FaCalendarCheck, FaTimes } from 'react-icons/fa';
+import { CONTACT, SECTIONS } from '@/constants';
 import { scrollToSection } from '@/utils/scroll';
 import { useMobile } from '@/hooks/useMobile';
 import '@/components/Navigation.css';
@@ -171,6 +171,15 @@ const Navigation: React.FC = () => {
             </li>
           ))}
         </ul>
+        <a
+          href={CONTACT.phone.tel}
+          className="nav-menu-cta"
+          onClick={() => setIsMenuOpen(false)}
+          aria-label={`${t('profile.cta')} - ${t('aria.call')} ${CONTACT.phone.display}`}
+        >
+          <FaCalendarCheck aria-hidden="true" />
+          <span>{t('profile.cta')}</span>
+        </a>
       </div>
     </nav>
   );
